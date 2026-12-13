@@ -1,0 +1,4922 @@
+[
+  {
+    "archivo": "modelos/local01.glb",
+    "arquero": true,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Atajada",
+        "segundos": 1.9,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.88,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.06,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Despeje en carrera",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/local02.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.8475,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0396,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/local03.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.9409,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0982,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/local04.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.7984,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0089,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/local05.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.9718,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.1176,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/local06.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.7895,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0033,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/local07.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.9576,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.1086,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/local08.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.8252,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0256,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/local09.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.9051,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0758,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/local10.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.8878,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0649,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/local11.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.8403,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0351,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/rival01.glb",
+    "arquero": true,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Atajada",
+        "segundos": 1.9,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.9466,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.1017,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Despeje en carrera",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/rival02.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.795,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0067,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/rival03.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.9726,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.1181,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/rival04.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.7916,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0045,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/rival05.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.953,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.1058,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/rival06.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.8316,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0297,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/rival07.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.8975,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.071,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/rival08.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.8955,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0697,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/rival09.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.8334,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0308,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/rival10.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.9518,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.105,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  },
+  {
+    "archivo": "modelos/rival11.glb",
+    "arquero": false,
+    "animaciones": [
+      {
+        "nombre": "Reposo",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Caminar",
+        "segundos": 1.08,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Correr",
+        "segundos": 0.52,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Pase",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro",
+        "segundos": 3.61,
+        "avanceZ_m": 1.71,
+        "origenZ_m": 0,
+        "contacto_s": 1.16,
+        "balonInicialDeGolpe_m": [
+          -0.105,
+          0.11,
+          1.21
+        ]
+      },
+      {
+        "nombre": "Tiro libre",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 0,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          3.365
+        ]
+      },
+      {
+        "nombre": "Control orientado",
+        "segundos": 0.82,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toque derecho",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          -0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Toque izquierdo",
+        "segundos": 0.54,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.26,
+        "balonInicialDeGolpe_m": [
+          0.13,
+          0.11,
+          0.32
+        ]
+      },
+      {
+        "nombre": "Conducción corta",
+        "segundos": 4.7922,
+        "avanceZ_m": 12.4,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Desmarque diagonal",
+        "segundos": 0.56,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Remate de primera",
+        "segundos": 2.8,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.35,
+        "balonInicialDeGolpe_m": [
+          -0.12,
+          0.11,
+          0.37
+        ]
+      },
+      {
+        "nombre": "Paso defensivo",
+        "segundos": 0.96,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Dominadas alternadas",
+        "segundos": 1.16,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Toques de muslo",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Vuelta al mundo",
+        "segundos": 1.36,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Levantada con empeine",
+        "segundos": 1.45,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.566,
+        "balonInicialDeGolpe_m": [
+          -0.136,
+          0.315,
+          0.34
+        ]
+      },
+      {
+        "nombre": "Volea lateral",
+        "segundos": 3.06,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.61,
+        "balonInicialDeGolpe_m": [
+          -0.42,
+          0.51,
+          0.56
+        ]
+      },
+      {
+        "nombre": "Toque de talón",
+        "segundos": 1.28,
+        "avanceZ_m": 0,
+        "origenZ_m": 0,
+        "contacto_s": 0.64,
+        "balonInicialDeGolpe_m": [
+          -0.174,
+          0.437,
+          -0.505
+        ]
+      },
+      {
+        "nombre": "Carrera con balón",
+        "segundos": 3.0049,
+        "avanceZ_m": 13.92,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Baile",
+        "segundos": 3.6,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Manos a las orejas",
+        "segundos": 2.85,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · Brazos al cielo",
+        "segundos": 3.15,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Festejo · A dormir",
+        "segundos": 3.2,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      },
+      {
+        "nombre": "Penal",
+        "segundos": 4.15,
+        "avanceZ_m": 3.8313,
+        "origenZ_m": 4.635,
+        "contacto_s": 1.7,
+        "balonInicialDeGolpe_m": [
+          0.012,
+          0.11,
+          8
+        ]
+      },
+      {
+        "nombre": "Postura A",
+        "segundos": 2.4,
+        "avanceZ_m": 0,
+        "origenZ_m": 0
+      }
+    ]
+  }
+]

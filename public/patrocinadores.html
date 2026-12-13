@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Football League · Patrocinadores</title>
+<style>
+body{background:#08172a;color:white;font:16px system-ui;margin:5vw auto;padding:0 4vw;max-width:1080px}
+small{color:#83f2bb;letter-spacing:.16em;font-weight:bold}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:16px}
+canvas{width:100%;border-radius:10px}
+h2{margin:30px 0 12px;font-size:18px}
+</style>
+<small>FOOTBALL LEAGUE</small>
+<h1>Patrocinadores del estadio</h1>
+<main></main>
+<script src="assets/sponsors/sponsors.js"></script>
+<script>
+const sponsors=window.createSponsors('assets/sponsors/patrocinadores.jpeg')
+const labels=['Vallas perimetrales','Anuncio del penal','Tifo de la tribuna','Marcador de gol','Estadísticas del penal · texto provisional']
+sponsors.ready.then(()=>{
+  Object.values(sponsors.placements).forEach((items,i)=>{
+    const heading=document.createElement('h2')
+    heading.textContent=labels[i]
+    const row=document.createElement('section')
+    document.querySelector('main').append(heading,row)
+    for(const item of items){
+      const canvas=document.createElement('canvas')
+      canvas.width=840
+      canvas.height=320
+      canvas.setAttribute('aria-label',item[0])
+      sponsors.draw(canvas.getContext('2d'),item,0,0,840,320)
+      row.append(canvas)
+    }
+  })
+}).catch(()=>document.querySelector('main').textContent='No se pudo cargar la lámina de patrocinadores.')
+</script>
+</html>

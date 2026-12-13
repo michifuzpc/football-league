@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Football League</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#031322;color:white;font-family:Arial,sans-serif}
+main{position:relative;width:min(100vw,177.78vh);margin:auto;top:max(0px,50vh - 28.125vw);overflow:hidden}
+canvas{width:100%;display:block}
+#menu{position:absolute;inset:0;background:linear-gradient(90deg,#031322fa, #031322bb 33%,transparent 72%);padding:5% 6%}
+small{font:bold 1.2vw monospace;letter-spacing:.18em;color:#b9fc54}
+h1{font:bold italic 7vw/.85 Arial;letter-spacing:-.065em;margin:1.6vw 0 2.3vw}
+button,a{font:bold 1.5vw Arial;color:white;cursor:pointer;border:none;text-decoration:none}
+#start{background:#bcfa52;color:#071928;padding:1.3vw 2vw;border-radius:.6vw}
+a{display:block;margin-top:2vw;width:fit-content;font-size:1.2vw}
+#back{position:absolute;top:4%;right:3%;background:#041529cc;padding:1vw;border-radius:.5vw}
+button:hover,a:hover{filter:brightness(1.2);text-decoration:underline}
+#views{position:absolute;right:3%;bottom:4%;background:#041529ed;padding:.7em 1em;border-radius:.6em;font:bold clamp(11px,1.1vw,17px) Arial;color:#bcfa52}
+#views select{font:inherit;color:white;background:#102841;border:0;border-radius:.3em;padding:.5em;cursor:pointer;margin-left:.4em}
+#menu[hidden]~#views{left:3%;top:4%;bottom:auto;right:auto}
+@media(max-width:600px){#views{padding:.35em}#views span{display:none}}
+#start,#play,#pens{display:block;width:18vw}
+#play,#pens{margin-top:.8vw;background:#132b42;padding:1vw;border-radius:.6vw;text-align:center}
+#hud{position:absolute;inset:0;pointer-events:none;text-align:center;font:bold 1.25vw Arial}
+#score,#tips,#banner{position:absolute;left:50%;transform:translateX(-50%);background:#041529ed;border-radius:.5em;padding:.8em 1em;white-space:nowrap}
+#score{top:4%;left:3%;transform:none;display:flex;align-items:stretch;overflow:hidden;background:linear-gradient(105deg,#10155b,#102997);box-shadow:0 3px 12px #00103350;padding:0;font:bold 1.55vw Arial;border-radius:.22em;font-variant-numeric:tabular-nums}
+#score>*{padding:.42em .64em}
+#clock{background:#fff;color:#0c193f;border-left:.35em solid #243dd2}
+#goals{background:#080e4e;min-width:3.7em}
+#score span:first-of-type{border-bottom:.18em solid #56acff}
+#score span:last-of-type{border-bottom:.18em solid #ff535b}
+#hud:not([hidden])~#views{top:auto;bottom:10%;left:3%;font-size:1vw}
+#menu label{display:flex;align-items:center;justify-content:space-between;width:21vw;font:bold 1.23vw Arial;margin-top:1em}
+#strategy{display:block;width:27vw;min-height:2.7em;font:1.05vw/1.35 Arial;color:#c5dbef;margin-top:.65em}
+#menu select{width:8.5vw;cursor:pointer;font:inherit;color:white;background:#142c45;border:1px solid #ffffff55;border-radius:.4em;padding:.45em}
+
+#tips{bottom:2%;font-size:1vw}
+#banner{top:42%;font-size:2.3vw;color:#bcfa52}
+#power{position:absolute;bottom:11%;left:40%;width:20%;accent-color:#bcfa52}
+@media(max-width:760px){#menu[hidden]~#views{font-size:10px}}
+#stats,#fans,#narrator,#weather{position:absolute;right:3%;top:15%;pointer-events:auto;background:#041529ed;border:1px solid #ffffff42;border-radius:.55em;padding:.65em .9em;font:bold clamp(10px,1.15vw,18px) Arial}
+#narrator{top:24%}
+#fans{top:33%}
+#fans::after{content:"　H"}
+#fans[aria-pressed=true],#narrator[aria-pressed=true]{color:#bcfa52}
+#narrator::after{content:"　N"}
+@media(max-width:760px){#narrator{top:30%}#fans{top:45%}}
+#weather::after{content:'  T';white-space:pre;color:#bcfa52}
+#stats{top:42%}
+@media(max-width:760px){#stats{top:60%}}
+#numbers{background:#071a30f7;color:white;border:1px solid #7490a8;border-radius:1.2vw;padding:2vw;width:40vw;text-align:center;font-size:1.25vw}
+#numbers::backdrop{background:#00101e77}
+#numbers table{width:100%;border-collapse:collapse;margin:1vw 0;font-variant-numeric:tabular-nums}
+#numbers td,#numbers th{padding:.7vw;border-bottom:1px solid #ffffff22}
+#numbers th:first-child{color:#71beff}#numbers th:last-child{color:#ff868b}
+#numbers button,#shootPen{background:#bcfa52;color:#071928;border-radius:.5vw;padding:.65vw 1.5vw;font-size:1.2vw}
+#penUI{position:absolute;bottom:3%;left:50%;transform:translateX(-50%);background:#041529ef;border:1px solid #ffffff35;border-radius:.9vw;padding:1vw 2vw;text-align:center;white-space:nowrap;font-size:1.2vw}
+#penUI progress{accent-color:#bcfa52;vertical-align:middle;width:12vw;margin:0 1vw}
+#penInfo{margin-bottom:.7vw}
+#penTitle{position:absolute;top:4%;left:50%;transform:translateX(-50%);background:#041529ef;padding:.8vw 1.5vw;border-radius:.55vw;font:bold 1.35vw Arial;white-space:nowrap}
+#penTitle b{color:#bcfa52}
+#shootPen{touch-action:none;user-select:none}
+#transmission{position:absolute;inset:0;pointer-events:none}
+#transmission[hidden],#downloadGoal[hidden]{display:none}
+#penalty.live #penTitle,#penalty.live #penInfo,#penalty.live #penPower,#penalty.live #shootPen:disabled{display:none}
+#penalty.live #penUI{bottom:1%;padding:.25vw .5vw;background:transparent;border:none}
+#penalty.live #penUI:has(#shootPen:disabled){display:none}
+#clipStatus{font:bold 1vw Arial;background:#061a32;border-radius:.45vw;padding:.5vw}
+#clipStatus:empty{display:none}
+#openGoal,#publish button,#downloadGoal{background:#143455;color:white;border-radius:.5em;padding:.7em 1em;font:bold 1.15vw Arial;margin:0;display:inline-block}
+#openGoal[hidden]{display:none}
+#publish{width:min(85vw,92vh);border:1px solid #426081;background:#041529;color:white;text-align:center;border-radius:16px;padding:1.2em}
+#publish::backdrop{background:#001020d9}
+#publish video{width:100%;max-height:49vh;display:block;margin:.7em auto}
+#publish textarea{font:inherit;color:white;background:#10273e;border:0;padding:.5em;width:100%;resize:none}
+#publish #shareGoal{background:#bcfa52;color:#041529}
+#publish button,#downloadGoal{font-size:clamp(11px,1vw,16px);margin-top:.5em}
+#shareStatus{font-size:14px;color:#bcfa52}
+</style>
+<main>
+<canvas width="1280" height="720" aria-label="Football League · Campo de fútbol 3D"></canvas>
+<section id="menu"><small>EDICIÓN 94</small><h1>FOOTBALL<br>LEAGUE</h1>
+<button id="start">▶　Jugar</button>
+<button id="play">Cinemática</button>
+<button id="pens">Penales</button>
+<label id="durationLabel">Duración real<select id="duration">
+<option value="30">0:30</option><option value="60">1:00</option><option value="90" selected>1:30</option><option value="120">2:00</option><option value="180">3:00</option><option value="300">5:00</option><option value="600">10:00</option>
+</select></label>
+<label>Dificultad rival<select id="difficulty">
+<option value="easy">Fácil</option><option value="normal" selected>Normal</option><option value="hard">Difícil</option>
+</select></label>
+<output id="strategy" for="difficulty"></output>
+<div role="alert"></div>
+<a href="public/patrocinadores.html">Patrocinadores ↗</a></section>
+<dialog id="publish" aria-label="Compartir gol">
+<small>¡GOL BENCHIPS!</small><video id="preview" controls playsinline></video>
+<textarea id="caption" rows="2" readonly aria-label="Texto para compartir"></textarea>
+<button id="shareGoal">Compartir en redes sociales</button>
+<a id="downloadGoal" download>Descargar video</a>
+<button id="copyGoal">Copiar texto</button>
+<button id="closeGoal">Cerrar</button>
+<p role="status" id="shareStatus"></p></dialog>
+<section id="penalty" hidden>
+<canvas id="transmission" width="1280" height="720" hidden></canvas>
+<div id="penTitle"><b id="penScore"></b> · <span id="penSponsor"></span></div>
+<div id="penUI"><div id="penInfo" aria-live="polite"></div><span id="penPower">Potencia <progress max="1" value="0"></progress></span><button id="shootPen">Mantén K y suelta</button>
+<span id="clipStatus" role="status"></span>
+<button id="openGoal" hidden>Ver y compartir gol</button></div>
+</section>
+<dialog id="numbers" aria-label="Estadísticas del partido">
+<small>ESTADÍSTICAS DEL PARTIDO</small>
+<table><thead><tr><th>AZUL</th><th id="statsClock"></th><th>ROJO</th></tr></thead><tbody></tbody></table>
+<button id="closeStats">Cerrar · E</button>
+</dialog>
+<section id="hud" hidden>
+<button id="stats" aria-keyshortcuts="E">Estadísticas · E</button>
+<button id="fans" aria-pressed="true" aria-keyshortcuts="H" title="Silenciar afición (H)">Afición · ON</button>
+<button id="narrator" aria-pressed="true" aria-keyshortcuts="N" title="Silenciar narrador (N)">Narrador · ON</button>
+<button id="weather" aria-keyshortcuts="T">☀ Sol</button>
+<div id="score"><time id="clock">00:00</time><span>AZU</span><b id="goals">0 – 0</b><span>ROJ</span></div><div id="banner" hidden></div>
+<progress id="power" max="1" hidden></progress>
+<div id="tips">WASD / Flechas · Mover　 Shift · Sprint　 J · Pase / Robo　 L · Pase largo　 K · Cargar y tirar　 Espacio · Elevar　 Z/X · Efecto　 Q · Cambiar　 P · Pausa</div>
+</section>
+<label id="views"><span>CÁMARA</span><select id="camera" aria-label="Cámara"><option value="0">0 · Automática</option></select></label>
+<button id="back" hidden>← Menú</button>
+</main>
+<script src="public/escena.js"></script>
+</html>
